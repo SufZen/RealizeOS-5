@@ -16,7 +16,7 @@
 ```
 realize-os
 ├── init [--template NAME] [--setup PATH]       Deploy & initialize
-├── serve [--port PORT] [--reload]              Start API + dashboard
+├── serve [--port PORT] [--reload]              Start the API server
 ├── bot                                          Start Telegram bot
 ├── status                                       Show system status
 ├── audit [--quick]                              Run audit playbook
@@ -117,7 +117,8 @@ realize-os init --setup setup.yaml       # From a setup file
 
 ### `realize-os serve`
 
-Start the API server and dashboard.
+Start the API server. It also serves the dashboard when the installation
+includes the built `static/index.html`, as the Docker image does.
 
 ```bash
 realize-os serve                         # Default: port 8080
