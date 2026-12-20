@@ -77,10 +77,12 @@ docker run -d -p 8080:8080 -v realizeos-data:/app/data ghcr.io/sufzen/realizeos-
 pip install realize-os
 realize-os init --template consulting
 realize-os serve
-# Dashboard → http://localhost:8080
+# API → http://localhost:8080
 ```
 
 > Requires **Python 3.11+**. Works on Windows, macOS, and Linux.
+> The PyPI package includes the API and Python operator CLI. Use the Docker
+> setup above for a bundled dashboard.
 </details>
 
 <details>
@@ -92,6 +94,9 @@ cd my-business && npx @realize-os/cli start
 ```
 
 > Requires **Node.js 18+** and **Docker**.
+> See the [npm CLI reference](realize-os-cli/README.md) for Docker project
+> commands. Commands such as `serve` and `audit` belong to the
+> [Python operator CLI](docs/cli-reference.md).
 </details>
 
 <details>
