@@ -6,20 +6,22 @@ Deploy and manage your **RealizeOS** AI operations system with Docker — from a
 
 ```bash
 # Create a new project
-npx realize-os init my-project
+npx @realize-os/cli init my-project
 cd my-project
 
 # Add your API keys
 nano .env
 
 # Start the system
-npx realize-os start
+npx @realize-os/cli start
 
 # Check status
-npx realize-os status
+npx @realize-os/cli status
 ```
 
 ## Commands
+
+Use the `realize-os` binary after installing `@realize-os/cli` globally.
 
 | Command | Description |
 |---------|-------------|
@@ -39,7 +41,7 @@ npx realize-os status
 V5 supports user-defined venture folders through safe slugs:
 
 ```bash
-npx realize-os venture create --key my-saas --name "My SaaS"
+npx @realize-os/cli venture create --key my-saas --name "My SaaS"
 ```
 
 The folder key becomes `systems/my-saas`. Use lowercase letters, numbers, and hyphens only. The display name is separate and can contain spaces.
@@ -47,11 +49,11 @@ The folder key becomes `systems/my-saas`. Use lowercase letters, numbers, and hy
 ## Init Options
 
 ```bash
-npx realize-os init my-project \
+npx @realize-os/cli init my-project \
   --port 9090 \
   --with-telegram \
   --with-gws \
-  --image ghcr.io/sufzen/realizeos:v5.0.0
+  --image ghcr.io/sufzen/realizeos-5:latest
 ```
 
 | Option | Default | Description |

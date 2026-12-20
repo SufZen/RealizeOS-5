@@ -4,6 +4,10 @@ This guide turns the RealizeOS audit plan into a repeatable operating workflow.
 
 ## Run the Audit
 
+Run these commands from a product checkout with the
+[Python operator CLI](cli-reference.md) installed. Start with `realize-os status`
+to check whether the workspace has been initialized.
+
 ```bash
 realize-os audit
 ```
